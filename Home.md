@@ -1,2 +1,3 @@
 Welcome to the NotenTeppich wiki!
-![Notenteppich](/assets/images/NotenTeppich320.png)
+
+![Notenteppich](https://notenteppich.webli.de/assets/images/NotenTeppich320.png)
